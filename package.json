@@ -1,0 +1,37 @@
+{
+  "name": "magpie-ashna",
+  "version": "0.1.0",
+  "description": "AshnaAI free-plan models (text, images, emulated tools) as a magpie/OpenCode provider over the web app's own chat API",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src",
+    "README.md",
+    "PROTOCOL.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "magpie-plugin",
+    "ashna",
+    "ashnaai",
+    "llm",
+    "openai-compatible",
+    "vision"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "magpie": {
+    "name": "AshnaAI",
+    "summary": {
+      "en": "AshnaAI's free-plan models (Claude, Grok, Kimi, GLM, DeepSeek, GPT) with image input and emulated tool calling, over the web app's own chat API, signed in with the ashna-web cookie.",
+      "zh": "用 ashna-web cookie 登入，把 AshnaAI 免費方案的模型（Claude、Grok、Kimi、GLM、DeepSeek、GPT）接進 magpie，支援圖片輸入與模擬工具呼叫。"
+    },
+    "maxConcurrency": 2
+  }
+}
