@@ -1,6 +1,6 @@
 # magpie-ashna
 
-AshnaAI's free-plan models as a [magpie](https://github.com/openclaw/magpie) /
+AshnaAI's free-plan models as a [magpie](https://github.com/yetone/magpie) /
 OpenCode provider, built on the web app's own chat API. Provider id: `ashna`.
 
 Use it from an agent as `ashna/<model>` (for example `ashna/ashna-x1`,
